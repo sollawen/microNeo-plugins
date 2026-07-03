@@ -1,0 +1,19 @@
+{
+  "name": "microNeo-plugins",
+  "owner": {
+    "name": "sollawen",
+    "url": "https://github.com/sollawen"
+  },
+  "plugins": [
+    {
+      "name": "aibp-claude",
+      "source": {
+        "source": "npm",
+        "package": "aibp-claude"
+      },
+      "description": "AIBP receiver for Claude Code — microNeo 选区/消息递送并立即触发响应",
+      "homepage": "https://github.com/sollawen/microNeo/tree/main/internal/aibp/aibp-agents/claude",
+      "repository": "https://github.com/sollawen/microNeo"
+    }
+  ]
+}
